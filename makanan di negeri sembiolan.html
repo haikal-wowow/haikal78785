@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makanan Negeri Sembilan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: white;
+            color: black;
+        }
+        header {
+            background-color: white;
+            color: black;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background-color: white;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+            border-top: 1px solid #ccc;
+            border-bottom: 1px solid #ccc;
+        }
+        nav a {
+            text-decoration: none;
+            color: black;
+            padding: 10px;
+            font-weight: bold;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        .slide {
+            display: none;
+        }
+        .active-slide {
+            display: block;
+        }
+        .comment-section {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #f2f2f2;
+        }
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #000;
+            color: black;
+            background-color: white;
+        }
+        button {
+            background-color: white;
+            color: black;
+            padding: 10px 20px;
+            border: 1px solid black;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Makanan Negeri Sembilan</h1>
+    <img src="bendera ng.png" width="500">
+    <p>Negeri Sembilan adalah sebuah negeri di Malaysia yang terkenal dengan pelbagai hidangan tradisional yang unik.</p>
+</header>
+
+<nav>
+    <a href="#slide1">Pengenalan</a>
+    <a href="#slide2">Masak Lemak Cili Api</a>
+    <a href="#slide3">Rendang Cili Api</a>
+    <a href="#slide4">Kuih Sopang</a>
+</nav>
+
+<main>
+    <!-- Slide 1 -->
+    <section id="slide1" class="slide active-slide">
+        <h2>Terdapat Tiga Jenis Makanan Di Negeri Sembilan Yang Wajib Dicuba</h2>
+        <p>Di Negeri Sembilan, terdapat pelbagai makanan yang wajib dicuba, termasuk Masak Lemak Cili Api, Rendang Cili Api, dan Kuih Sopang.</p>
+
+        <!-- Ruangan komen hanya di slide pertama -->
+        <div class="comment-section">
+            <h3>Ruangan Komen:</h3>
+            <textarea rows="4" cols="50" placeholder="Tinggalkan komen anda di sini..."></textarea><br><br>
+            <button>Hantar</button>
+        </div>
+    </section>
+
+    <!-- Slide 2 -->
+    <section id="slide2" class="slide">
+        <h2>Pertama: Masak Lemak Cili Api</h2>
+        <p>Masak Lemak Cili Api adalah masakan yang terkenal di Negeri Sembilan. Ia dikenali kerana rasa pedas yang memikat.</p>
+        <h3>Resepi Masak Lemak Cili Api:</h3>
+        <ul>
+            <li>1 kg daging lembu</li>
+            <li>1 genggam cili api</li>
+            <li>1 batang serai, diketuk</li>
+            <li>500ml santan</li>
+            <li>1 helai daun kunyit</li>
+            <li>Garam dan gula secukup rasa</li>
+        </ul>
+        <h3>Cara Penyediaan:</h3>
+        <ol>
+            <li>Rebus daging lembu sehingga empuk.</li>
+            <li>Masukkan serai, cili api, dan daun kunyit.</li>
+            <li>Tuangkan santan dan masak sehingga kuah pekat.</li>
+            <li>Tambahkan garam dan gula secukup rasa.</li>
+        </ol>
+        <img src="daging.jpeg" width="250">
+    </section>
+
+    <!-- Slide 3 -->
+    <section id="slide3" class="slide">
+        <h2>Kedua: Rendang Cili Api</h2>
+        <p>Rendang Cili Api merupakan satu lagi hidangan yang sangat digemari di Negeri Sembilan. Ia berasaskan daging yang dimasak dengan rempah ratus dan cili api.</p>
+        <h3>Resepi Rendang Cili Api:</h3>
+        <ul>
+            <li>1 kg daging lembu</li>
+            <li>10 biji cili api</li>
+            <li>1 batang serai, diketuk</li>
+            <li>2 helai daun kunyit</li>
+            <li>1 kotak santan pekat</li>
+            <li>Garam secukup rasa</li>
+        </ul>
+        <h3>Cara Penyediaan:</h3>
+        <ol>
+            <li>Rebus daging dengan serai dan daun kunyit.</li>
+            <li>Masukkan santan dan cili api kisar.</li>
+            <li>Reneh hingga kuah pekat dan daging empuk.</li>
+        </ol>
+        <img src="Ayam Rendang cili padi.jpg" width="250">
+    </section>
+
+    <!-- Slide 4 -->
+    <section id="slide4" class="slide">
+        <h2>Ketiga: Kuih Sopang</h2>
+        <p>Kuih Sopang adalah makanan manis tradisional yang terkenal di Negeri Sembilan.</p>
+        <h3>Resepi Kuih Sopang:</h3>
+        <ul>
+            <li>500g tepung beras</li>
+            <li>250g kelapa parut</li>
+            <li>1 sudu besar gula merah</li>
+            <li>Air daun pandan</li>
+        </ul>
+        <h3>Cara Penyediaan:</h3>
+        <ol>
+            <li>Campurkan tepung beras dan kelapa parut.</li>
+            <li>Bentuk bulat kecil dan kukus 10 minit.</li>
+            <li>Taburkan gula merah di atas kuih.</li>
+        </ol>
+        <img src="sopang.jpeg" width="250">
+    </section>
+</main>
+
+<script>
+    // Navigasi slide ikut link menu
+    const slides = document.querySelectorAll('.slide');
+    const links = document.querySelectorAll('nav a');
+    
+    links.forEach((link, index) => {
+        link.addEventListener('click', () => {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active-slide');
+                if (i === index) slide.classList.add('active-slide');
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
